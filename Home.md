@@ -2,9 +2,9 @@ Welcome to the base64-translator wiki!
 
 ## Requirements
 
--A computer
--Python3
--Pyperclip
+ - A computer
+ - Python3
+ - Pyperclip
 
 ## Features
 
