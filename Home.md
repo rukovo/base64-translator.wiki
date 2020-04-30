@@ -1,5 +1,11 @@
 Welcome to the base64-translator wiki!
 
+## Requirements
+
+-A computer
+-Python3
+-Pyperclip
+
 ## Features
 
 Encodes text into base64
